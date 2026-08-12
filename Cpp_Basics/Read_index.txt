@@ -1,0 +1,61 @@
+Basics_1.cpp - Basic information related to header files that can be
+                included for flexible programming;
+             - Basic information on data types that are usually used and their value range
+             - Information on how to print output to terminal
+
+Basics_2.cpp - Information related to 'const' keyword and how to use it in code
+
+Basics_3.cpp - Information related to how namespaces can be used to prevent name conflicts in code
+
+Basics_4.cpp - Information on 'typedef' and its modern version 'using' for aliasing complex types for better readability and maintainability
+             - Continuation with arithmetic operators, just like they work in C
+             - Type casting related study and information
+Basics_5.cpp - User input and output : cin and cout
+             - std::getline(std::cin >> std::ws, variable)
+             - std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n') : this helps with getting rid of the unnecessary white spaces until it gets a newline
+Basics_6.cpp - Useful math related functions
+Hypotenuse_calculation.cpp - Program to calculate the hypotenuse of a right triangle
+Basics_7.cpp - Control statements (if, if...else, if...else if....else, switch-cases)
+Calculator_1.cpp - Simple program for basic calculations (+ - * / %)
+Basics_8.cpp - Ternary operator, logical operators
+Temp_conv.cpp - Simple program for temperature conversion
+Basics_9.cpp - Useful string methods
+Basics_10.cpp - Loop Control statements(while, do-while, for) with break and continue
+Basics_11.cpp - Nested loops with an example
+random_prog.cpp - progrom for random number generator (pseudo random), then a random event generator using switch-cases
+Num_guess_game.cpp - number guessing game
+Func_1.cpp - lesson on functions, overloading & polymorphism included, global and local scoping concept
+Bank_prog.cpp - simple program to simulate the fundamental operations of a bank - deposit and withdrawal
+RoPaSci.cpp - simple program for rock-paper-scissor game with application of functions and basic c++ knowledge
+Arrays_1.cpp - basics on arrays, sizeof operator
+Arrays_2.cpp - iterating over arrays, foreach loop, passing an array to a function
+Arrays_3.cpp - searching array for an element - linear search
+Arrays_4.cpp - sorting an array - bubble sort
+Fill_func.cpp - information related to fill() function
+user_inp_arr.cpp - entering user input in arrays
+Arrays_5.cpp - 2D arrays or matrices
+quiz_game.cpp - programming a quiz game using arrays
+memo_1.cpp - information related to memory addresses
+memo_2.cpp - pass by reference and address
+const_para.cpp - const parameters and useful use case
+cred_card_valid.cpp - program to check the validity of a credit card number using Luhn algo.
+pointers_1. cpp - address-of operator(&) and dereference operator(*) related information, null value and nullptr (null pointer)
+TicTacToe.cpp - program for tic-tac-toe game
+memo_3.cpp - dynamic memory allocation for single identifiers and an array
+recursion_1.cpp - information on recursion and its uses
+recursion_2.cpp - calculating factorial of a number using recursion
+func_temp.cpp - information related to function template and use cases
+struct_1.cpp - information related to struct and use cases
+struct_2.cpp - passing struct as arguments to functions
+enum_1.cpp - information of enum and uses
+oop_1.cpp - object oriented programming basics and information
+oop_2.cpp - constructors in oop
+oop_3.cpp - overloaded constructors in oop
+oop_4.cpp - getter and setter functions in oop along with concept of abstraction
+oop_5.cpp - concept of inheritance in oop
+
+---Moving on to learning git and more OOP concepts with DSA
+
+
+
+*make sure to create the calculator program on completion of loops and functions, and that will be 'Ultimate_calc.cpp'
