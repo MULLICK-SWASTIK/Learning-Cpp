@@ -1,0 +1,76 @@
+Containers - Containers in STL are used to store collections of objects. They provide various data structures like vector, list, set, and map to efficiently manage and access data.
+
+Algorithms - Algorithms are a collection of functions that perform tasks such as searching, sorting, and manipulating data stored in containers. They are designed to work with a wide variety of data types.
+
+Functions - Functions in STL include a range of utility functions that perform specific operations on data, such as for_each and transform, making it easier to process collections of data.
+
+Iterators - Iterators are objects that point to elements within a container and provide a way to traverse through the container. They are essential for accessing and modifying elements in STL containers.
+
+1. pair (utility library)
+2. vectors
+    - initialisation
+    - push_back
+    - front
+    - back
+    - iterator
+    - for each
+    - erase
+    - insert
+    - size
+    - access element
+    - swap
+    - clear
+3. list
+    - push_front / emplace_front
+    - front
+4. deque
+5. stack (lifo)
+    - push / emplace
+    - top
+    - pop
+    - size
+    - swap
+    - empty
+6. Queue (fifo)
+    - push / emplace
+    - front
+    - pop
+    - size
+    - swap
+    - empty
+7. Priority Queue (Internally heap)
+    - top
+    - pop
+    - push / emplace
+    - empty
+    - size
+8. Set container
+    - insert / emplace
+    - find()
+    - erase (iterator, element, (it1, it2))
+    - count
+    - lower_bound
+    - upper_bound
+9. Multiset
+    - insert
+    - erase
+10. unordered_set(lower_bound and ub does not works)
+11. map
+    - insert / emplace / mpp[key] = value
+    - find
+    - empty
+    - size
+    - lower_bound
+    - upper_bound
+12. multimap
+    - equal_range
+13. Functions and Algorithms
+    - sort
+    - accumulate
+    - round
+    - find
+    - comparator
+    - next_permutation
+    - max_element
+    - reverse
+    - pow
