@@ -59,3 +59,4 @@ oop_5.cpp - concept of inheritance in oop
 
 
 *make sure to create the calculator program on completion of loops and functions, and that will be 'Ultimate_calc.cpp'
+*make sure to apply object oriented programming to make it more modular and cohesive.
